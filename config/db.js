@@ -1,6 +1,5 @@
-const { config } = require('dotenv');
+require('dotenv').config();
 const { Pool } = require('pg');
-config();
 
 const pool = new Pool({
     user: process.env.DB_USER,
